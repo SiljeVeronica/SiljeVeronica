@@ -1,32 +1,29 @@
-Hei!
+# Hi, I'm Silje!
 
-Jeg er nylig ferdig med en bachelor i IT og digitalisering, og har interesse for programvareutvikling, kunstig intelligens, maskinlæring og dataanalyse.
-Akkurat nå bygger jeg egne prosjekter for å utvikle ferdighetene mine videre, få mer praktisk erfaring og vise hva jeg kan gjennom GitHub.
+I'm an IT & Digitalization graduate from Molde University College, Norway, interested in software development, artificial intelligence and data analytics.
 
----
-Hello!
+I enjoy building digital products and exploring new technologies. I'm currently working on independent development projects to expand my technical skills.
 
-I recently completed a bachelor’s degree in IT and Digitalization, and I’m interested in software development, artificial intelligence, machine learning and data analytics.
-I’m currently working on personal projects to continue developing my skills, gain practical experience and showcase my work on GitHub.
+## Technologies & Tools
 
----
+- **Web:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- **Backend & Databases:** Python, SQL, FastAPI, Supabase
+- **AI & Data:** Scikit-learn, Pandas, NumPy, Jupyter, Power BI
+- **Tools & Platforms:** Git, GitHub, VS Code, Sanity CMS, Vercel
 
-- Python 
-- NumPy, Pandas
-- Git & GitHub
-- HTML, CSS, JavaScript
-- Jupyter Notebook  
+## Featured Projects
 
----
+### MACÉ Café – Website & CMS
+Independent website concept built with Next.js, React, TypeScript and Sanity CMS.
 
-## Kontakt / Contact
+[Live Demo](https://mace-cafe-landing-page.vercel.app) | [Source Code](https://github.com/SiljeVeronica/mace-cafe)
 
-- E-post: siljeverono@gmail.com
-- LinkedIn: [https://www.linkedin.com/in/silje-veronica-f%C3%B8lsvik-b45782298]
----
+### California Housing – Machine Learning
+Machine learning project focused on predictive modelling and data analysis.
 
-Takk for at du besøkte profilen min!
-Ta gjerne kontakt hvis du vil samarbeide, har spørsmål eller bare vil si hei!
+[Source Code](https://github.com/SiljeVeronica/ML-California-Housing-Analysis)
 
-Thanks for visiting my profile!
-Feel free to get in touch if you want to collaborate, ask something, or just say hi!
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/silje-veronica-f%C3%B8lsvik-b45782298)
+- [Email](mailto:siljeverono@gmail.com)
