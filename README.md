@@ -15,9 +15,11 @@ I enjoy building digital products that combine functionality, thoughtful design 
 
 ### Coastal Intelligence — Maritime Intelligence Platform
 
-A maritime monitoring and analytics platform exploring vessel tracking, AIS data and interactive geospatial visualization.
+A maritime monitoring and analytics platform featuring AIS vessel tracking, interactive maps and geospatial data visualization.
 
-`Python` `FastAPI` `Next.js` `TypeScript`
+`Python` `FastAPI` `Next.js` `TypeScript` `MapLibre`
+
+[Live Demo](https://coastal-intelligence-gamma.vercel.app/)
 
 ### Norwegian Football — Interactive Storytelling
 
