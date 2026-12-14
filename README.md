@@ -1,25 +1,43 @@
 # Hi, I'm Silje!
 
-I'm an IT & Digitalization graduate from Molde University College, Norway, interested in software development, artificial intelligence and data analytics.
+IT & Digitalization graduate from Molde University College, Norway, with interests in software development, artificial intelligence and data analytics.
 
-I enjoy building digital products and exploring new technologies. I'm currently working on independent development projects to expand my technical skills.
+I enjoy building digital products that combine functionality, thoughtful design and real-world applications. My projects range from full-stack web applications to interactive data visualizations and machine learning.
 
 ## Technologies & Tools
 
-- **Web:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS
-- **Backend & Databases:** Python, SQL, FastAPI, Supabase
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Svelte, Tailwind CSS
+- **Backend & Databases:** Python, FastAPI, SQL, Supabase
 - **AI & Data:** Scikit-learn, Pandas, NumPy, Jupyter, Power BI
 - **Tools & Platforms:** Git, GitHub, VS Code, Sanity CMS, Vercel
 
 ## Featured Projects
 
-### MACÉ Café – Website & CMS
-Independent website concept built with Next.js, React, TypeScript and Sanity CMS.
+### Coastal Intelligence — Maritime Intelligence Platform
 
-[Live Demo](https://mace-cafe-landing-page.vercel.app) | [Source Code](https://github.com/SiljeVeronica/mace-cafe)
+A maritime monitoring and analytics platform exploring vessel tracking, AIS data and interactive geospatial visualization.
 
-### California Housing – Machine Learning
-Machine learning project focused on predictive modelling and data analysis.
+`Python` `FastAPI` `Next.js` `TypeScript`
+
+### Norwegian Football — Interactive Storytelling
+
+An interactive editorial experience exploring Norwegian football's journey back to the international stage through storytelling and data visualization.
+
+`Svelte` `TypeScript`
+
+### MACÉ Café — Website & CMS
+
+A responsive café website with a headless CMS for managing menus, images and website content.
+
+`Next.js` `React` `TypeScript` `Sanity CMS`
+
+[Live Demo](https://mace-cafe-landing-page.vercel.app/) | [Source Code](https://github.com/SiljeVeronica/mace-cafe)
+
+### California Housing — Machine Learning
+
+A machine learning project exploring housing price prediction through data analysis, predictive modelling and model evaluation.
+
+`Python` `Scikit-learn` `Pandas`
 
 [Source Code](https://github.com/SiljeVeronica/ML-California-Housing-Analysis)
 
